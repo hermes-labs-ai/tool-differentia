@@ -1,15 +1,18 @@
 # Tool Differentia
 
-Archival repository for a Hermes Labs Zenodo technical note. Read the paper
-at https://hermes-labs.ai/research/tool-differentia or cite the DOI directly.
+> LintLang H1.6 compares tool names and descriptions in the same parsed input.
+> A pair can lack distinguishing terms even when both tools are valid on their own.
 
-## What this is
+## Teaching example
 
-A deterministic, pre-runtime static analysis (LintLang H1.6) that flags when
-two individually valid AI-agent tool definitions jointly fail to provide the
-distinguishing information ("tool differentia") an agent needs to select
-between them. Makes no model or network calls; a clean result does not
-establish semantic distinguishability or runtime tool-selection correctness.
+The library exercise uses recorded term sets from LintLang 0.3.8. Adding
+print and ebook boundaries distinguishes the tools. Decorative colors also
+pass the term check while leaving the selection rule unclear. The optional
+final cell can run the scanner after installation.
+
+- [Open in Colab](https://colab.research.google.com/github/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb) and select Runtime → Run all.
+- [Read the notebook on GitHub](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb).
+- [Reference software in the paper, LintLang 0.3.8](https://github.com/hermes-labs-ai/lintlang/tree/v0.3.8#h16-tool-descriptions-without-a-differentia).
 
 ## Canonical identity
 
@@ -21,7 +24,7 @@ establish semantic distinguishability or runtime tool-selection correctness.
 - Canonical HTML edition: https://hermes-labs.ai/research/tool-differentia
 - Hosted PDF: https://hermes-labs.ai/papers/tool-differentia-technical-note-v1.0.1.pdf
 - Publication index entry: https://github.com/hermes-labs-ai/hermes-publications/tree/main/papers/tool-differentia
-- Tool that operationalizes this note: https://github.com/hermes-labs-ai/lintlang
+- Software repository: https://github.com/hermes-labs-ai/lintlang
 
 ## Evidence boundary
 
@@ -38,7 +41,7 @@ line, or the unrelated `hermes-agent` project.
 
 ## Citation
 
-See CITATION.cff in this repository, or:
+For the published byline, use the preferred citation in CITATION.cff.
 
 Bosch, R. (2026). Tool Differentia: Relational Static Analysis for AI Agent
-Tool Descriptions (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.21817243
+Tool Descriptions (Version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.21820025

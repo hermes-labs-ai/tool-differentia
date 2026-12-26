@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "Tool Differentia: Relational Static Analysis for AI Agent Tool Descriptions",
   "description": "Archival package for the Zenodo technical note that defines tool differentia and describes H1.6, a deterministic, pre-runtime static analysis for AI agent tool descriptions implemented in LintLang. This repository packages the paper and its citation/discovery metadata; the reference analysis it describes is implemented in the separate LintLang repository.",
-  "identifier": "https://doi.org/10.5281/zenodo.21817243",
+  "identifier": "https://doi.org/10.5281/zenodo.21820025",
   "codeRepository": "https://github.com/hermes-labs-ai/tool-differentia",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "version": "1.0.1",
@@ -28,6 +28,8 @@
   "relatedLink": [
     "https://hermes-labs.ai/research/tool-differentia",
     "https://github.com/hermes-labs-ai/lintlang",
-    "https://github.com/hermes-labs-ai/hermes-publications/tree/main/papers/tool-differentia"
+    "https://github.com/hermes-labs-ai/hermes-publications/tree/main/papers/tool-differentia",
+    "https://doi.org/10.5281/zenodo.21817243",
+    "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb"
   ]
 }

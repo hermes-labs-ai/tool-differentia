@@ -36,6 +36,18 @@
     "@type": "MediaObject",
     "encodingFormat": "application/pdf",
     "name": "tool-differentia-technical-note-v1.0.1.pdf",
-    "sha256": "094cb8423c08df2911fd755ab8c438532d3b09715d1b09665ac526e5edaabe28"
+    "sha256": "094cb8423c08df2911fd755ab8c438532d3b09715d1b09665ac526e5edaabe28",
+    "contentUrl": "https://hermes-labs.ai/papers/tool-differentia-technical-note-v1.0.1.pdf"
+  },
+  "url": "https://hermes-labs.ai/research/tool-differentia",
+  "version": "1.0.1",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "@id": "https://doi.org/10.5281/zenodo.21817243"
+  },
+  "subjectOf": {
+    "@type": "LearningResource",
+    "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/differentia.ipynb",
+    "learningResourceType": "Interactive notebook"
   }
 }
